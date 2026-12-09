@@ -19,10 +19,10 @@ Account used (own account on the free plan, or Learner Lab): Own account on the 
 ## The Glue job
 
 The two lines printed by the job on Glue (Run details, Cloudwatch logs, Output logs):
-trips written: 60000   zone_daily rows: 750
-total revenue: 1102589.42
 
 ```
+trips written: 60000   zone_daily rows: 750
+total revenue: 1102589.42
 
 ```
 

@@ -1,14 +1,14 @@
 # Assignment #6: Report
 
-**Name:**
-**Student ID:**
-**Email:**
+**Name:*Preetam Manjunath Hegde*
+**Student ID:*801496859*
+**Email:*phegde4@charlotte.edu*
 
 ---
 
 ## Seed and day
 
-Seed used for `datagen.py`:
+Seed used for `datagen.py`: 801496859
 
 Your day for query 3:
 

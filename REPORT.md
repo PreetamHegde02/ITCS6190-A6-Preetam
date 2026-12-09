@@ -10,15 +10,17 @@
 
 Seed used for `datagen.py`: 801496859
 
-Your day for query 3:
+Your day for query 3: 2026-09-30
 
-Account used (own account on the free plan, or Learner Lab):
+Account used (own account on the free plan, or Learner Lab): Own account on the free plan, region US East (Ohio), us-east-2.
 
 ---
 
 ## The Glue job
 
 The two lines printed by the job on Glue (Run details, Cloudwatch logs, Output logs):
+trips written: 60000   zone_daily rows: 750
+total revenue: 1102589.42
 
 ```
 
@@ -30,13 +32,14 @@ The two lines printed by the job on Glue (Run details, Cloudwatch logs, Output l
 Duration of the run, number of workers, and your estimate of what the run cost (Glue bills
 per DPU-hour; a G.1X worker is 1 DPU; look up the current price for `us-east-1`):
 
+The run took [ADD execution time from the Runs tab] on 2 G.1X workers (2 DPUs). Glue charges $0.44 per DPU-hour, billed per second with a 1-minute minimum, so the cost is 2 x (run time in hours) x $0.44. A one-minute run is about $0.015, so this run cost only a few cents at most.
 
 
 In the hands-ons you started a Spark cluster with Docker before every job. What did you
 have to start or manage here, and what did Glue do for you? Name one thing you give up in
 exchange.
 
-
+I gave Glue the script, a role and two parameters, and Glue created the Spark workers, ran the job and shut them down. In exchange I give up control: I cannot choose the Spark version or tune the cluster as freely, and I depend on Glue's startup time and pricing.
 
 ## Catalog and Athena
 
